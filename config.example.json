@@ -1,0 +1,70 @@
+{
+  "preamble": 4,
+  "meters": [
+    {
+      "name": "1号楼冷水表-01",
+      "type": "0x10",
+      "address": "10010000000001",
+      "key": "00112233445566778899AABBCCDDEEFF",
+      "cipher": true,
+      "values": {
+        "total": "1234.56",
+        "settle_total": "1200.00",
+        "instant_flow": "0.35",
+        "temperature": "18.50",
+        "pressure": "210.00",
+        "work_hours": "8760",
+        "settle_day": 1,
+        "read_day": 1,
+        "valve_open": true,
+        "battery_low": false
+      },
+      "simulate": {
+        "flow_m3h": 0
+      }
+    },
+    {
+      "name": "2号楼热量表-01",
+      "type": "0x22",
+      "address": "10010000000002",
+      "key": "11223344556677889900AABBCCDDEEFF",
+      "cipher": true,
+      "values": {
+        "settle_heat": "320.00",
+        "current_heat": "325.50",
+        "settle_cool": "0.00",
+        "current_cool": "0.00",
+        "heat_power": "4.20",
+        "instant_flow": "0.35",
+        "total": "1234.56",
+        "supply_temp": "55.00",
+        "return_temp": "42.00",
+        "supply_pressure": "320.00",
+        "return_pressure": "180.00",
+        "work_hours": "8760"
+      },
+      "simulate": {
+        "flow_m3h": 0.6,
+        "speed_x": 1
+      }
+    },
+    {
+      "name": "3号楼燃气表-01",
+      "type": "0x30",
+      "address": "10010000000003",
+      "key": "00112233445566778899AABBCCDDEEFF",
+      "cipher": false,
+      "values": {
+        "total": "86.40",
+        "settle_total": "80.00",
+        "instant_flow": "0.05",
+        "temperature": "20.00",
+        "pressure": "2.50",
+        "work_hours": "2100"
+      },
+      "simulate": {
+        "flow_m3h": 0
+      }
+    }
+  ]
+}

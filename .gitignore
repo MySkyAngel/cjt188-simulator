@@ -1,0 +1,30 @@
+# 构建产物
+/build/
+/dist/
+*.spec.bak
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 运行日志与临时文件
+*.log
+*.err
+*.tmp
+
+# 编辑器 / 操作系统
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# WorkBuddy 本地数据
+.workbuddy/
