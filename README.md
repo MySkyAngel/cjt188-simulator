@@ -45,6 +45,7 @@ cjt188-simulator/
 ├── dist/
 │   └── cjt188-simulator.exe  # 本地打包产物（约 10.9 MB，免 Python 运行；不随仓库提交，可用 build_exe.bat 生成）
 ├── config.example.json
+├── 地址表.md           # 地址域规则、内置/推荐测试地址表、通配与广播、写地址示例
 ├── CHANGELOG.md       # 版本更新记录
 ├── .gitignore
 └── README.md
